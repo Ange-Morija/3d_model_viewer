@@ -128,5 +128,3 @@ This project is licensed under the MIT License. See the [LICENSE](LICENSE) file 
 For questions or support, please contact the project maintainer at kouamenananangemorija@gmail.com
 
 ## Example
-
-![alt text](image.png)
